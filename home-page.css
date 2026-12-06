@@ -98,6 +98,22 @@ h3 {
     gap: 35px;
 }
 
+.navbar a.active {
+    position: relative;
+    color: var(--green-dark);
+    font-weight: 700;
+}
+
+.navbar a.active::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: -6px;
+    left: 0;
+    height: 2px;
+    background: var(--green-dark);
+}
+
 
 /* =========================================================
    3. HERO
@@ -570,6 +586,19 @@ h3 {
 .footer-brand {
     flex: 1 1 300px;
     max-width: 380px;
+}
+
+.footer-brand-name {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.brand-cap {
+    color: #133E7C;
+}
+
+.brand-avenir {
+    color: #158B6D;
 }
 
 .footer-brand p {

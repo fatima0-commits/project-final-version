@@ -283,16 +283,13 @@ h1 {
 }
 
 /* 3ème, 4ème et 5ème parties */
-.deug,
-.licence,
-.metiers {
+.section-block {
     max-width: 1120px;
     margin: 40px auto;
     padding: 0 20px;
 }
-
-.deug h2,
-.licence h2,
+#deug h2,
+#licence h2,
 .metiers h2 {
     color: #133e7c;
     font-size: 28px;
@@ -303,8 +300,8 @@ h1 {
     margin-bottom: 22px;
 }
 
-.deug>p,
-.licence>p {
+#deug>p,
+#licence>p {
     color: #64748b;
     font-size: 14px;
     line-height: 1.6;
